@@ -6,7 +6,7 @@ O vídeo será baixado automaticamente.
 
 Instale o Kwibo e comece a baixar vídeos do Kwai sem marca d’água em poucos segundos:
 
-[![Baixar Kwibo](https://img.shields.io/badge/Kwibo-Download%20Grátis-blue?style=for-the-badge\&logo=googleplay)](https://play.google.com/store/apps/details?id=com.kwai.video.downloader.nowatermark)
+[![Baixar Kwibo](https://img.shields.io/badge/Kwibo-Download%20Grátis-blue?style=for-the-badge\&logo=googleplay)](https://play.google.com/store/apps/details?id=com.kwai.video.downloader.nowatermark&source=github&wiki=Como-baixar-video-do-kawaii-sem-a-marca-dagua)
 
 ---
 
